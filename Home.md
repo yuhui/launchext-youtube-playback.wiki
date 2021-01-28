@@ -1,0 +1,24 @@
+# Introduction
+
+This is an extension for Adobe Experience Platform Launch to track YouTube video playback.
+
+It performs the following functions:
+
+- Prepares YouTube IFrame elements with `enablejsapi` and `origin` parameters.
+- Detects all YouTube player and playback events, including playback state change, playback quality and rate changes, and player errors.
+
+It also allows a selector to be used to select specific YouTube IFrame elements to track their playback.
+
+[Adobe Exchange Program app listing](https://exchange.adobe.com/experiencecloud.details.104160.youtube-playback-tracking.html)
+
+***
+
+# Quick Start
+
+1. Create a new Rule or open an existing Rule, for example, one with a "Window Loaded" Event.
+2. _(optional)_ Add the "Load YouTube IFrame API script" Action.
+3. Add the "Enable video playback tracking" Action. If the "Load YouTube IFrame API script" Action was not used, then this Action will ensure that the YouTube IFrame API script is loaded.
+
+Then add the appropriate Events in your Rules to track YouTube video playback interactions. Refer to each Event's table of Data Elements that you can use in your Rules' Conditions and Actions.
+
+Use the appropriate Data Elements in your Rules to retrieve data about the YouTube video playback interactions, like the player's state, current time, video URL, etc. More information is available when setting up the Data Element.
