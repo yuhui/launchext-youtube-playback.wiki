@@ -2,15 +2,15 @@ Here's an example of how you can enable playback tracking for a YouTube video th
 
 In your web page's code that loads the YouTube video dynamically, add a Custom Event at the end:
 
-```
+```javascript
 var youtubeVideo = document.createElement('iframe');
 youtubeVideo.src = "https://www.youtube.com/embed/..."; // the YouTube embed URL
 
 /** START important code to add */
-youtubeVideo.addEventListener('load', function() {**
-  // dispatch a Custom Event for Adobe Launch to detect**
-  var videoLoadedEvent = new Custom Event('YouTube video loaded');**
-  this.dispatchEvent(videoLoadedEvent);**
+youtubeVideo.addEventListener('load', function() {
+  // dispatch a Custom Event for Adobe Launch to detect
+  var videoLoadedEvent = new Custom Event('YouTube video loaded');
+  this.dispatchEvent(videoLoadedEvent);
 });
 /** END important code to add */
 
