@@ -1,4 +1,4 @@
-Here's an example of how you can enable playback tracking for a YouTube video that is dynamically loaded, e.g. by clicking a link to open an overlay that shows the video.
+Here's an example of how you can enable playback tracking for a YouTube video that is dynamically loaded, e.g. show a YouTube video in an overlay when the user clicks a button.
 
 In your web page's code that loads the YouTube video dynamically, add a Custom Event at the end:
 
