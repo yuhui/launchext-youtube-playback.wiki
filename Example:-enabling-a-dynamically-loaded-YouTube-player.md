@@ -21,4 +21,13 @@ placeholder.appendChild(youtubeVideo);
 
 Then, in Adobe Launch, create a Rule with a "Custom Event" Event Type that listens for the `YouTube video loaded` event. In that Rule, add the "Enable video playback tracking" Action Type from this extension.
 
-(If you're not familiar with Custom Events, not to worry. You can also use a Direct Call to perform the above function too.)
+If you're not familiar with Custom Events, not to worry. You can also use a Direct Call to perform the above function too. For example:
+
+```javascript
+/** START important code to add */
+youtubeVideo.addEventListener('load', function() {
+  // dispatch a Direct Call for Adobe Launch to detect
+  _satellite.track('YouTube video loaded');
+});
+/** END important code to add */
+```
