@@ -9,7 +9,7 @@ youtubeVideo.src = "https://www.youtube.com/embed/..."; // the YouTube embed URL
 /** START important code to add */
 youtubeVideo.addEventListener('load', function() {
   // dispatch a Custom Event for Adobe Launch to detect
-  var videoLoadedEvent = new Custom Event('YouTube video loaded');
+  var videoLoadedEvent = new CustomEvent('YouTube video loaded');
   this.dispatchEvent(videoLoadedEvent);
 });
 /** END important code to add */
