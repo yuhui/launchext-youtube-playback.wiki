@@ -45,8 +45,16 @@
   </tr>
   <tr>
     <td>Video Milestone</td>
-    <td>The YouTube player has reached a particular moment ("milestone") in the playing video.</td>
-    <td>Set fixed thresholds by percentages or seconds, e.g. "25, 50, 75 per cent".</td>
+    <td>
+      The YouTube player has reached a particular moment ("milestone") in the playing video.<br />
+      &nbsp;<br />
+      For "live" videos, milestones are based on when the video has started playing.
+    </td>
+    <td>
+      Set fixed thresholds by percentages or seconds, e.g. "25, 50, 75 per cent".<br />
+      &nbsp;<br />
+      Only seconds-based thresholds can be used with "live" videos.
+    </td>
   </tr>
   <tr>
     <td>Video Paused</td>
