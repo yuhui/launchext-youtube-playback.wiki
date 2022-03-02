@@ -66,6 +66,12 @@
     <td>&nbsp;</td>
   </tr>
   <tr>
+    <td>Video Type</td>
+    <td>YouTube type of the currently loaded/playing video.</td>
+    <td>String</td>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
     <td>Video URL</td>
     <td>YouTube URL of the currently loaded/playing video.</td>
     <td>String</td>
