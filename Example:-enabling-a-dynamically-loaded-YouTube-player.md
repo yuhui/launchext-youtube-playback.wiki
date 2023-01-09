@@ -8,7 +8,7 @@ youtubeVideo.src = "https://www.youtube.com/embed/..."; // the YouTube embed URL
 
 /** START important code to add */
 youtubeVideo.addEventListener('load', function() {
-  // dispatch a Custom Event for Adobe Launch to detect
+  // dispatch a Custom Event for AEP Tags to detect
   var videoLoadedEvent = new CustomEvent('YouTube video loaded');
   this.dispatchEvent(videoLoadedEvent);
 });
@@ -26,7 +26,7 @@ If you're not familiar with Custom Events, not to worry. You can also use a Dire
 ```javascript
 /** START important code to add */
 youtubeVideo.addEventListener('load', function() {
-  // dispatch a Direct Call for Adobe Launch to detect
+  // dispatch a Direct Call for AEP Tags to detect
   _satellite.track('YouTube video loaded');
 });
 /** END important code to add */
