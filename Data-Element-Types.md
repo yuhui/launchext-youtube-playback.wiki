@@ -12,6 +12,24 @@
     <td>&nbsp;</td>
   </tr>
   <tr>
+    <td>Error Code</td>
+    <td>Numeric code that identifies the type of error that has occurred.</td>
+    <td>Integer</td>
+    <td>Only available with the "Player Error" Event Type.</td>
+  </tr>
+  <tr>
+    <td>Error Message</td>
+    <td>Message about the error that occurred.</td>
+    <td>String</td>
+    <td>Only available with the "Player Error" Event Type.</td>
+  </tr>
+  <tr>
+    <td>Module Names</td>
+    <td>Comma-separated list of module names that have been loaded.</td>
+    <td>String</td>
+    <td>Only available with the "API Changed" Event Type.</td>
+  </tr>
+  <tr>
     <td>Video Current Time</td>
     <td>Elapsed time in seconds since the video started playing.</td>
     <td>Floating point number</td>
@@ -60,6 +78,18 @@
     <td>&nbsp;</td>
   </tr>
   <tr>
+    <td>Video Played Segment Time</td>
+    <td>Duration of seconds since the video was last played.</td>
+    <td>Floating point number</td>
+    <td>Only available with the "Video Paused", "Video Ended" and "Player Removed" Event Types.</td>
+  </tr>
+  <tr>
+    <td>Video Played Total Time</td>
+    <td>Total duration of seconds between all the video plays and pauses.</td>
+    <td>Floating point number</td>
+    <td>Only available with the "Video Paused", "Video Ended" and "Player Removed" Event Types.</td>
+  </tr>
+  <tr>
     <td>Video Title</td>
     <td>YouTube title of the currently loaded/playing video.</td>
     <td>String</td>
@@ -82,23 +112,5 @@
     <td>The player's current volume between <code>0</code> and <code>100</code>.</td>
     <td>Integer</td>
     <td>&nbsp;</td>
-  </tr>
-  <tr>
-    <td>Error Code</td>
-    <td>Numeric code that identifies the type of error that has occurred.</td>
-    <td>Integer</td>
-    <td>Only available with the "Player Error" Event Type.</td>
-  </tr>
-  <tr>
-    <td>Error Message</td>
-    <td>Message about the error that occurred.</td>
-    <td>String</td>
-    <td>Only available with the "Player Error" Event Type.</td>
-  </tr>
-  <tr>
-    <td>Module Names</td>
-    <td>Comma-separated list of module names that have been loaded.</td>
-    <td>String</td>
-    <td>Only available with the "API Changed" Event Type.</td>
   </tr>
 </table>
