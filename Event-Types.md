@@ -10,15 +10,6 @@
     <td>&nbsp;</td>
   </tr>
   <tr>
-    <td>Playback Quality Changed</td>
-    <td>The video playback quality has changed.</td>
-    <td>&nbsp;</td>
-  </tr>
-  <tr>
-    <td>Playback Rate Changed</td>
-    <td>The video playback rate has changed.</td>
-  </tr>
-  <tr>
     <td>Player Error</td>
     <td>An error has occurred in the YouTube player.</td>
     <td>&nbsp;</td>
@@ -27,6 +18,20 @@
     <td>Player Ready</td>
     <td>The YouTube player is loaded and ready to receive events from the YouTube IFrame API.</td>
     <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td>Player Removed</td>
+    <td>The YouTube player is unloaded from the browser window, e.g. when the browser navigates to another page, when the browser tab/window is closed, etc.</td>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td>Playback Quality Changed</td>
+    <td>The video playback quality has changed.</td>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td>Playback Rate Changed</td>
+    <td>The video playback rate has changed.</td>
   </tr>
   <tr>
     <td>Video Buffering</td>
