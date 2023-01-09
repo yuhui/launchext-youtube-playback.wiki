@@ -10,7 +10,7 @@ In this example, a `data-track-playback` attribute has been added to the first `
 <iframe width="560" height="315" src="https://www.youtube.com/embed/9mdMm7fJp2Q" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 ```
 
-Then, in the "Enable video playback tracking" Action type:
+Then, in the "Enable video playback tracking" Action Type from this extension:
 1. Choose the "specific players" radio button.
 2. Enter this in the "Players matching the CSS selector" field: `iframe[data-track-playback="yes"]`
 
