@@ -19,7 +19,7 @@ var placeholder = document.getElementById('youtube_video_placeholder');
 placeholder.appendChild(youtubeVideo);
 ```
 
-Then, in AEP Tags, create a Rule with a "Custom Event" Event Type that listens for the `YouTube video loaded` event. In that Rule, add the "Enable video playback tracking" Action Type from this extension.
+Then in AEP Tags, create a Rule with a "Custom Event" Event Type that listens for the `YouTube video loaded` event. In that Rule, add the "Enable video playback tracking" Action Type from this extension.
 
 If you're not familiar with Custom Events, not to worry. You can also use a Direct Call Event Type to perform the above function too. For example:
 
