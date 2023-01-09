@@ -97,7 +97,7 @@
   </tr>
   <tr>
     <td>Video Type</td>
-    <td>YouTube type of the currently loaded/playing video.</td>
+    <td>Type of the currently loaded/playing video: <code>live</code><code>video-on-demand</code>.</td>
     <td>String</td>
     <td>&nbsp;</td>
   </tr>
