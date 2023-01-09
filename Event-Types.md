@@ -32,6 +32,7 @@
   <tr>
     <td>Playback Rate Changed</td>
     <td>The video playback rate has changed.</td>
+    <td>&nbsp;</td>
   </tr>
   <tr>
     <td>Video Buffering</td>
