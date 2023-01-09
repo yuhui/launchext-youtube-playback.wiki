@@ -10,7 +10,7 @@
     <td>
       <ul>
         <li>Use CSS selectors to specify YouTube player IFrames that should be tracked.</li>
-        <li>Control loading of the YouTube IFrame API when players are enable.</li>
+        <li>Control loading of the YouTube IFrame API when players are enabled.</li>
       </ul>
     </td>
   </tr>
