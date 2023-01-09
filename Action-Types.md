@@ -15,7 +15,7 @@
     </td>
   </tr>
   <tr>
-    <td>Load YouTube IFrame API script</td>
+    <td>Load YouTube IFrame API Script</td>
     <td>Loads the YouTube IFrame API script into the web page, if it has not been loaded yet.</td>
     <td>&nbsp;</td>
   </tr>
