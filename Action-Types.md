@@ -5,7 +5,7 @@
     <th>Configuration Options</th>
   </tr>
   <tr>
-    <td>Enable YouTube Video Playback Tracking</td>
+    <td>Enable video playback tracking</td>
     <td>Sets up the YouTube players to work with the YouTube IFrame API. This detects the video playback interactions so that they can be tracked.</td>
     <td>
       <ul>
@@ -15,7 +15,7 @@
     </td>
   </tr>
   <tr>
-    <td>Load YouTube IFrame API Script</td>
+    <td>Load YouTube IFrame API script</td>
     <td>Loads the YouTube IFrame API script into the web page, if it has not been loaded yet.</td>
     <td>&nbsp;</td>
   </tr>
