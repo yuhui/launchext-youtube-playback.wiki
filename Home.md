@@ -1,3 +1,5 @@
+![[YouTube Playback extension icon]](https://github.com/yuhui/launchext-youtube-playback/blob/master/app-icon%20192x192.jpg?raw=true)
+
 # Introduction
 
 This is an extension for Adobe Experience Platform Tags to track YouTube video playback.
