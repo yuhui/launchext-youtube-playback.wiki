@@ -14,7 +14,7 @@ In this example, a `data-track-playback` attribute has been added to the first Y
 
 # Setup
 
-Follow the steps described in [Tutorial 1: basic implementation](Tutorial-1:-basic-implementation) to setup the Rules and Data Elements.
+Follow the steps described in [Tutorial 1: basic implementation](../Tutorial-1:-basic-implementation) to setup the Rules and Data Elements.
 
 However, you will need to change the "Enable video tracking" Rule to track specific players that match the provided CSS selector.
 
