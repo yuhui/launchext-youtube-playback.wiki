@@ -20,9 +20,9 @@ Before continuing, ensure that you have installed the YouTube Playback extension
 
 #### YouTube player state
 
-![[Data element: YouTube player state]](./Tutorial-1/data-element-youtube-player-state.png?raw=true)
-
 This Data Element returns the player's state of the YouTube video that triggered the playback event.
+
+![[Data element: YouTube player state]](./Tutorial-1/data-element-youtube-player-state.png?raw=true)
 
 1. Create a Data Element with the name: "YouTube player state".
     - Extension: YouTube Playback
@@ -35,9 +35,9 @@ This Data Element returns the player's state of the YouTube video that triggered
 
 #### YouTube video current time
 
-![[Data element: YouTube video current time]](./Tutorial-1/data-element-youtube-video-current-time.png?raw=true)
-
 This Data Element returns the current playing time (in seconds) of the YouTube video that triggered the playback event.
+
+![[Data element: YouTube video current time]](./Tutorial-1/data-element-youtube-video-current-time.png?raw=true)
 
 1. Create a Data Element with the name: "YouTube video current time".
     - Extension: YouTube Playback
@@ -50,9 +50,9 @@ This Data Element returns the current playing time (in seconds) of the YouTube v
 
 #### YouTube video duration
 
-![[Data element: YouTube video duration]](./Tutorial-1/data-element-youtube-video-duration.png?raw=true)
-
 This Data Element returns the duration (in seconds) of the YouTube video that triggered the playback event.
+
+![[Data element: YouTube video duration]](./Tutorial-1/data-element-youtube-video-duration.png?raw=true)
 
 1. Create a Data Element with the name: "YouTube video duration".
     - Extension: YouTube Playback
@@ -65,9 +65,9 @@ This Data Element returns the duration (in seconds) of the YouTube video that tr
 
 #### YouTube video milestone
 
-![[Data element: YouTube video milestone]](./Tutorial-1/data-element-youtube-video-milestone.png?raw=true)
-
 This Data Element returns the milestone that has just been played of the YouTube video that triggered the playback event.
+
+![[Data element: YouTube video milestone]](./Tutorial-1/data-element-youtube-video-milestone.png?raw=true)
 
 1. Create a Data Element with the name: "YouTube video milestone".
     - Extension: YouTube Playback
@@ -80,9 +80,9 @@ This Data Element returns the milestone that has just been played of the YouTube
 
 #### YouTube video URL
 
-![[Data element: YouTube video URL]](./Tutorial-1/data-element-youtube-video-url.png?raw=true)
-
 This Data Element returns the URL of the YouTube video that triggered the playback event.
+
+![[Data element: YouTube video URL]](./Tutorial-1/data-element-youtube-video-url.png?raw=true)
 
 1. Create a Data Element with the name: "YouTube video URL".
     - Extension: YouTube Playback
@@ -99,9 +99,9 @@ This Data Element returns the URL of the YouTube video that triggered the playba
 
 #### Enable video tracking
 
-![[Rule: Enable video tracking]](./Tutorial-1/rule-enable-video-tracking.png?raw=true)
-
 This Rule prepares your YouTube videos' playback behaviour to be tracked by the YouTube Playback extension properly. Without this Rule, no tracking would occur at all, because the extension would not be aware of your videos.
+
+![[Rule: Enable video tracking]](./Tutorial-1/rule-enable-video-tracking.png?raw=true)
 
 1. Create a Rule with the name "YouTube Playback: Enable video tracking".
 2. Add an Event:
@@ -119,8 +119,6 @@ This Rule prepares your YouTube videos' playback behaviour to be tracked by the 
 
 ### Track playback events
 
-![[Rule: Track playback events]](./Tutorial-1/rule-track-playback-events.png?raw=true)
-
 This Rule is triggered when any of the following YouTube video playback events occur:
 - Video started playing.
 - Video playback was paused.
@@ -130,6 +128,8 @@ This Rule is triggered when any of the following YouTube video playback events o
 - Video playback passed any of these milestones: 25%, 50%, 75% of the video's duration.
 
 When these events occur, the YouTube video's URL, player state, current time and duration are logged to the browser's console.
+
+![[Rule: Track playback events]](./Tutorial-1/rule-track-playback-events.png?raw=true)
 
 1. Create a Rule with the name "YouTube Playback: Track playback events".
 2. Add the first Event:
