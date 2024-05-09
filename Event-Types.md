@@ -10,6 +10,11 @@
     <td>&nbsp;</td>
   </tr>
   <tr>
+    <td>Autoplay Blocked</td>
+    <td>The user's browser blocks autoplay or scripted video playback features, collectively referred to as "autoplay"..</td>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
     <td>Player Error</td>
     <td>An error has occurred in the YouTube player.</td>
     <td>&nbsp;</td>
