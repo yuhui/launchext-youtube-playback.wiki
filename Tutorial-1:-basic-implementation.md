@@ -1,5 +1,3 @@
-# Tutorial 1: Basic implementation
-
 This tutorial guides you through the implementation of the YouTube Playback extension in your AEP Tags property. It can be used with most YouTube videos in your website.
 
 - The YouTube videos are embedded in the web page's HTML code, so that the browser loads them together with the web page.
@@ -8,17 +6,17 @@ This tutorial guides you through the implementation of the YouTube Playback exte
 
 At the end of this tutorial, you will have 2 Rules and 5 Data Elements to track the playback behaviour of your YouTube videos.
 
-## Setup
+# Setup
 
 Before continuing, ensure that you have installed the YouTube Playback extension in your Tags property.
 
 ![YouTube Playback extension configuration](https://github.com/yuhui/launchext-youtube-playback/blob/master/preview-image-1.png?raw=true)
 
-### Data Elements
+## Data Elements
 
 ![[Data elements]](./Tutorial-1/data-elements.png?raw=true)
 
-#### YouTube player state
+### YouTube player state
 
 This Data Element returns the player's state of the YouTube video that triggered the playback event.
 
@@ -33,7 +31,7 @@ This Data Element returns the player's state of the YouTube video that triggered
     - Storage Duration: None
 2. Save the Data Element.
 
-#### YouTube video current time
+### YouTube video current time
 
 This Data Element returns the current playing time (in seconds) of the YouTube video that triggered the playback event.
 
@@ -48,7 +46,7 @@ This Data Element returns the current playing time (in seconds) of the YouTube v
     - Storage Duration: None
 2. Save the Data Element.
 
-#### YouTube video duration
+### YouTube video duration
 
 This Data Element returns the duration (in seconds) of the YouTube video that triggered the playback event.
 
@@ -63,7 +61,7 @@ This Data Element returns the duration (in seconds) of the YouTube video that tr
     - Storage Duration: None
 2. Save the Data Element.
 
-#### YouTube video milestone
+### YouTube video milestone
 
 This Data Element returns the milestone that has just been played of the YouTube video that triggered the playback event.
 
@@ -78,7 +76,7 @@ This Data Element returns the milestone that has just been played of the YouTube
     - Storage Duration: None
 2. Save the Data Element.
 
-#### YouTube video URL
+### YouTube video URL
 
 This Data Element returns the URL of the YouTube video that triggered the playback event.
 
@@ -93,11 +91,11 @@ This Data Element returns the URL of the YouTube video that triggered the playba
     - Storage Duration: None
 2. Save the Data Element.
 
-### Rules
+## Rules
 
 ![[Rules]](./Tutorial-1/rules.png?raw=true)
 
-#### Enable video tracking
+### Enable video tracking
 
 This Rule prepares your YouTube videos' playback behaviour to be tracked by the YouTube Playback extension properly. Without this Rule, no tracking would occur at all, because the extension would not be aware of your videos.
 
@@ -117,7 +115,7 @@ This Rule prepares your YouTube videos' playback behaviour to be tracked by the 
         - Load YouTube IFrame API script if it hasn't been loaded yet: selected
 4. Save the Rule.
 
-### Track playback events
+## Track playback events
 
 This Rule is triggered when any of the following YouTube video playback events occur:
 - Video started playing.
@@ -177,7 +175,7 @@ When these events occur, the YouTube video's URL, player state, current time and
         ```
 7. Save the Rule.
 
-## How it works
+# How it works
 
 When the user opens a web page that embeds your YouTube videos, then the "Enable YouTube video tracking" Rule runs and goes through all of the videos in that page and enable tracking for each of them. This is a required step to enable the extension to detect all of the YouTube videos that are embedded in the page.
 
@@ -194,7 +192,7 @@ This tracking works even when there are more than one YouTube videos in the same
 
 All of the above video playback tracking is accomplished with the 2 Rules and 5 Data Elements only. There is no need to have separate sets of Rules and Data Elements for each of YouTube video. This greatly simplifies your implementation to track YouTube videos. This benefits your developers too, allowing them to focus on adding YouTube videos to their web pages without needing to implement additional tracking code.
 
-## Try it out!
+# Try it out!
 
 Add the 2 Rules and 5 Data Elements to a library in AEP Tags, then build that library for your Development environment.
 
