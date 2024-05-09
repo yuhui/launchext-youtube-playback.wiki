@@ -115,7 +115,7 @@ This Rule prepares your YouTube videos' playback behaviour to be tracked by the 
         - Load YouTube IFrame API script if it hasn't been loaded yet: selected
 4. Save the Rule.
 
-## Track playback events
+### Track playback events
 
 This Rule is triggered when any of the following YouTube video playback events occur:
 - Video started playing.
