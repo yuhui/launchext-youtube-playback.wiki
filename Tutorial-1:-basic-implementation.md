@@ -163,7 +163,7 @@ When these events occur, the YouTube video's URL, player state, current time and
         - Execute globally: _not_ selected
         - Edit Code:
         ![[Rule: Track playback events | Action: Core > Custom Code > Edit code]](./Tutorial-1/rule-enable-video-tracking-action-youtube-playback-enable-video-playback-tracking.png?raw=true)
-        ```
+        ```javascript
         console.group(`YouTube video playback event detected: ${_satellite.getVar('YouTube player state', event)}`);
         console.log(`Video URL: ${_satellite.getVar('YouTube video URL', event)}`);
         console.log(`Video current time: ${_satellite.getVar('YouTube video current time', event)} seconds`);
