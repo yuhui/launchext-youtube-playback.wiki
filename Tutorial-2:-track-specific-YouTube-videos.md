@@ -34,6 +34,10 @@ In this Rule, use this Action:
 
 In our example, this CSS selector will select the first YouTube video.
 
+> **Important!**
+>
+> Ensure that the "Enable video tracking" Rule has _one_ Action only, which is the one shown above. Do not include the Action from Tutorial 1. If you include that Action too, then you will end up tracking _all_ YouTube videos, instead of the specific ones.
+
 Continue with the rest of Tutorial 1 to finish setting up the video playback tracking.
 
 # How it works
