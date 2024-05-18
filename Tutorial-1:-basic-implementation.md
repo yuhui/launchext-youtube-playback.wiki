@@ -177,7 +177,7 @@ When these events occur, the YouTube video's URL, player state, current time and
 
 # How it works
 
-When the user opens a web page that embeds your YouTube videos, then the "Enable YouTube video tracking" Rule runs and goes through all of the videos in that page and enable tracking for each of them. This is a required step to enable the extension to detect all of the YouTube videos that are embedded in the page.
+When the user opens a web page that embeds your YouTube videos, then the "Enable YouTube video tracking" Rule runs and goes through all of the videos in that page. For every video that it finds, it enables tracking on that video. This is a required step to enable the extension to detect all of the YouTube videos that are embedded in the page.
 
 Also, that Rule loads YouTube's IFrame API script. This IFrame API script causes the YouTube videos' playback behaviours to be made available to the extension. This is also a required step, so that the extension can detect the playback events from your YouTube videos.
 
