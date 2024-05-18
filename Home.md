@@ -17,10 +17,14 @@ It also allows a selector to be used to select specific YouTube IFrame elements 
 
 # Quick Start
 
-1. Create a new Rule or open an existing Rule, for example, one with a "Window Loaded" Event.
-2. _(optional)_ Add the "Load YouTube IFrame API Script" [Action Type](https://github.com/yuhui/launchext-youtube-playback/wiki/Action-Types).
-3. Add the "Enable video playback tracking" [Action Type](https://github.com/yuhui/launchext-youtube-playback/wiki/Action-Types). If the "Load YouTube IFrame API Script" Action Type was not used, then this Action Type will ensure that the YouTube IFrame API script is loaded.
+1. Create a new Rule or open an existing Rule, for example, one with a "DOM Ready" Event.
+2. _(optional)_ Add the "Load YouTube IFrame API Script" [Action Type](./Action-Types).
+3. Add the "Enable video playback tracking" [Action Type](./Action-Types). If the "Load YouTube IFrame API Script" Action Type was not used, then this Action Type will ensure that the YouTube IFrame API script is loaded.
 
-Then add the appropriate [Event Types](https://github.com/yuhui/launchext-youtube-playback/wiki/Event-Types) in your Rules to track YouTube video playback interactions. Refer to each Event Type's table of Data Element Types that you can use in your Rules' Conditions and Actions.
+Then add the appropriate [Event Types](./Event-Types) in your Rules to track YouTube video playback interactions. Refer to each Event Type's table of Data Element Types that you can use in your Rules' Conditions and Actions.
 
-Use the appropriate [Data Element Types](https://github.com/yuhui/launchext-youtube-playback/wiki/Data-Element-Types) in your Rules to retrieve data about the YouTube video playback interactions, like the player's state, current time, video URL, etc. More information is available when setting up the Data Element Type.
+Use the appropriate [Data Element Types](./Data-Element-Types) in your Rules to retrieve data about the YouTube video playback interactions, like the player's state, current time, video URL, etc. More information is available when setting up the Data Element Type.
+
+# Tutorials
+
+Refer to the tutorials, starting with [Tutorial 1: basic implementation](./Tutorial-1:-basic-implementation) to get more details on using the YouTube Playback extension.
