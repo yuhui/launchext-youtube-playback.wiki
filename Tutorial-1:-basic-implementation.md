@@ -12,7 +12,7 @@ Before continuing, ensure that you have installed the YouTube Playback extension
 
 ![YouTube Playback extension configuration](https://github.com/yuhui/launchext-youtube-playback/blob/master/preview-image-1.png?raw=true)
 
-> Don't worry about the version number. At the time when this tutorial was written, the extension was at version 2.6.2. But you should use the latest version available in AEP Tags. All of the steps below can still be followed for a successful implementation.
+> Don't worry about the version number. You should use the latest version available in AEP Tags. All of the steps below can still be followed for a successful implementation.
 
 ## Data Elements
 
